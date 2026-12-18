@@ -31,7 +31,7 @@ if (function_exists('plugForm') === false) {
 
 Kirby::plugin(
 	name: 'plug/forms',
-	version: '0.1.0',
+	version: '0.2.0',
 	extends: [
 		'options' => [
 			// sender of every notification email; change per site before go-live

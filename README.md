@@ -429,7 +429,7 @@ kept indefinitely; clean them up by hand if a client asks.
 | Request | Response |
 |---|---|
 | `GET /api/plug-forms/forms` | `[{ "name": "contact", "count": 12 }]`: configured forms and forms with a log |
-| `GET /api/plug-forms/forms/<form>/submissions?page=1&limit=100` | `{ form, total, page, limit, data: [...] }`, newest first, `limit` max 500 |
+| `GET /api/plug-forms/forms/<form>/submissions?page=1&limit=100` | `{ form, total, page, limit, fields, data: [...] }`, newest first, `limit` max 500. `fields`: field names → labels in config order (0.2+; `[]` for a form that is no longer configured) |
 
 In PHP: `Plug\Forms\Log::read('contact')` returns the same entries.
 

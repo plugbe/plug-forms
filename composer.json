@@ -2,7 +2,7 @@
 	"name": "plug/forms",
 	"description": "Lightweight, secure forms for Kirby 6: validation, CSRF, honeypot, rate limiting, reCAPTCHA v3, email and JSON logging, with or without JavaScript",
 	"type": "kirby-plugin",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"license": "MIT",
 	"authors": [
 		{

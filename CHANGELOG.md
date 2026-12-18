@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 – 2026-12-18
 
+- Added: the submissions API returns `fields`, the configured field names with their labels in config order (used by plug-panelforms 2.0)
 - Fixed: an `in` rule error crashed while building its message; `in` now has its own message (nl, fr, en)
 - Added: `AGENT.md` and `CLAUDE.md` with the guideline for building forms and changing the plugin
 - Added: extensive README (reference, recipes, security model, troubleshooting, migration from Uniform)

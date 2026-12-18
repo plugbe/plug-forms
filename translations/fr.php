@@ -9,6 +9,7 @@ return [
 	'plug-forms.error.maxLength'       => 'Utilisez au maximum {value} caractères.',
 	'plug-forms.error.minLength'       => 'Utilisez au moins {value} caractères.',
 	'plug-forms.error.accepted'        => 'Veuillez cocher cette case pour continuer.',
+	'plug-forms.error.in'              => 'Veuillez choisir une option valide.',
 	'plug-forms.error.expired'         => 'Le formulaire a expiré. Actualisez la page et réessayez.',
 	'plug-forms.error.tooFast'         => 'Le formulaire a été envoyé trop rapidement. Veuillez réessayer.',
 	'plug-forms.error.blocked'         => 'Le formulaire n’a pas pu être envoyé.',

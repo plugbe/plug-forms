@@ -9,6 +9,7 @@ return [
 	'plug-forms.error.maxLength'       => 'Please use no more than {value} characters.',
 	'plug-forms.error.minLength'       => 'Please use at least {value} characters.',
 	'plug-forms.error.accepted'        => 'Please tick this box to continue.',
+	'plug-forms.error.in'              => 'Please choose a valid option.',
 	'plug-forms.error.expired'         => 'The form has expired. Please refresh the page and try again.',
 	'plug-forms.error.tooFast'         => 'The form was sent too quickly. Please try again.',
 	'plug-forms.error.blocked'         => 'The form could not be sent.',

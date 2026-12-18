@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: an `in` rule error crashed while building its message; `in` now has its own message (nl, fr, en)
+- Added: `AGENT.md` and `CLAUDE.md` with the guideline for building forms and changing the plugin
+- Added: extensive README (reference, recipes, security model, troubleshooting, migration from Uniform)
+- Added: `dev/smtp-sink.php` and `dev/submit.sh` for local testing
+
 ## 0.1.0 – 2026-12-18
 
 First version, replacing Uniform and uniform-recaptcha in Plug projects (Kirby 6).

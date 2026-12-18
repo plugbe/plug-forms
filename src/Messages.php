@@ -18,6 +18,7 @@ class Messages
 		'maxLength' => 'plug-forms.error.maxLength',
 		'minLength' => 'plug-forms.error.minLength',
 		'accepted'  => 'plug-forms.error.accepted',
+		'in'        => 'plug-forms.error.in',
 	];
 
 	public static function resolve(string|null $message, array $data = []): string

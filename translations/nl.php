@@ -9,6 +9,7 @@ return [
 	'plug-forms.error.maxLength'       => 'Gebruik maximaal {value} tekens.',
 	'plug-forms.error.minLength'       => 'Gebruik minstens {value} tekens.',
 	'plug-forms.error.accepted'        => 'Vink dit aan om verder te gaan.',
+	'plug-forms.error.in'              => 'Kies een geldige optie.',
 	'plug-forms.error.expired'         => 'Het formulier is verlopen. Vernieuw de pagina en probeer opnieuw.',
 	'plug-forms.error.tooFast'         => 'Het formulier werd te snel verzonden. Probeer het opnieuw.',
 	'plug-forms.error.blocked'         => 'Het formulier kon niet worden verzonden.',

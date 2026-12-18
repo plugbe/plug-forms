@@ -73,7 +73,10 @@ class Validator
 
 	protected static function message(array $field, string $rule, array $options): string
 	{
-		$data = ['value' => $options[0] ?? ''];
+		// `{value}` is the rule's option, e.g. the length of `maxLength`;
+		// list options like the values of `in` are joined
+		$option = $options[0] ?? '';
+		$data   = ['value' => is_array($option) ? implode(', ', array_map('strval', $option)) : (string)$option];
 
 		if (isset($field['messages'][$rule]) === true) {
 			return Messages::resolve($field['messages'][$rule], $data);

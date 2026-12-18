@@ -1,0 +1,26 @@
+<?php
+
+return [
+	'plug-forms.success'               => 'Bedankt! Je bericht is verzonden.',
+	'plug-forms.error.invalid'         => 'Controleer de gemarkeerde velden.',
+	'plug-forms.error.required'        => 'Dit veld is verplicht.',
+	'plug-forms.error.email'           => 'Vul een geldig e-mailadres in.',
+	'plug-forms.error.url'             => 'Vul een geldige URL in.',
+	'plug-forms.error.maxLength'       => 'Gebruik maximaal {value} tekens.',
+	'plug-forms.error.minLength'       => 'Gebruik minstens {value} tekens.',
+	'plug-forms.error.accepted'        => 'Vink dit aan om verder te gaan.',
+	'plug-forms.error.expired'         => 'Het formulier is verlopen. Vernieuw de pagina en probeer opnieuw.',
+	'plug-forms.error.tooFast'         => 'Het formulier werd te snel verzonden. Probeer het opnieuw.',
+	'plug-forms.error.blocked'         => 'Het formulier kon niet worden verzonden.',
+	'plug-forms.error.recaptcha'       => 'We konden niet bevestigen dat je geen robot bent. Probeer het opnieuw.',
+	'plug-forms.error.javascript'      => 'Zet JavaScript aan om dit formulier te verzenden.',
+	'plug-forms.error.rateLimit'       => 'Je hebt al te veel berichten verzonden. Probeer het later opnieuw.',
+	'plug-forms.error.failed'          => 'Er ging iets mis bij het verzenden. Probeer het later opnieuw.',
+	'plug-forms.error.network'         => 'Geen verbinding. Controleer je internet en probeer opnieuw.',
+	'plug-forms.error.file.count'      => 'Je kan maximaal {max} bestand(en) toevoegen.',
+	'plug-forms.error.file.size'       => 'Het bestand is te groot (maximaal {max}).',
+	'plug-forms.error.file.type'       => 'Dit bestandstype is niet toegestaan ({types}).',
+	'plug-forms.error.file.upload'     => 'Het bestand kon niet worden opgeladen.',
+	'plug-forms.email.subject'         => 'Nieuw bericht via {site} ({form})',
+	'plug-forms.email.intro'           => 'Nieuw bericht via het formulier van',
+];

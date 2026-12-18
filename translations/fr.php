@@ -1,0 +1,26 @@
+<?php
+
+return [
+	'plug-forms.success'               => 'Merci ! Votre message a été envoyé.',
+	'plug-forms.error.invalid'         => 'Veuillez vérifier les champs indiqués.',
+	'plug-forms.error.required'        => 'Ce champ est obligatoire.',
+	'plug-forms.error.email'           => 'Veuillez saisir une adresse e-mail valide.',
+	'plug-forms.error.url'             => 'Veuillez saisir une URL valide.',
+	'plug-forms.error.maxLength'       => 'Utilisez au maximum {value} caractères.',
+	'plug-forms.error.minLength'       => 'Utilisez au moins {value} caractères.',
+	'plug-forms.error.accepted'        => 'Veuillez cocher cette case pour continuer.',
+	'plug-forms.error.expired'         => 'Le formulaire a expiré. Actualisez la page et réessayez.',
+	'plug-forms.error.tooFast'         => 'Le formulaire a été envoyé trop rapidement. Veuillez réessayer.',
+	'plug-forms.error.blocked'         => 'Le formulaire n’a pas pu être envoyé.',
+	'plug-forms.error.recaptcha'       => 'Nous n’avons pas pu confirmer que vous n’êtes pas un robot. Veuillez réessayer.',
+	'plug-forms.error.javascript'      => 'Activez JavaScript pour envoyer ce formulaire.',
+	'plug-forms.error.rateLimit'       => 'Vous avez déjà envoyé trop de messages. Réessayez plus tard.',
+	'plug-forms.error.failed'          => 'Une erreur est survenue lors de l’envoi. Réessayez plus tard.',
+	'plug-forms.error.network'         => 'Pas de connexion. Vérifiez votre connexion internet et réessayez.',
+	'plug-forms.error.file.count'      => 'Vous pouvez ajouter {max} fichier(s) au maximum.',
+	'plug-forms.error.file.size'       => 'Le fichier est trop volumineux (maximum {max}).',
+	'plug-forms.error.file.type'       => 'Ce type de fichier n’est pas autorisé ({types}).',
+	'plug-forms.error.file.upload'     => 'Le fichier n’a pas pu être téléversé.',
+	'plug-forms.email.subject'         => 'Nouveau message via {site} ({form})',
+	'plug-forms.email.intro'           => 'Nouveau message via le formulaire de',
+];

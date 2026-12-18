@@ -1,0 +1,30 @@
+{
+	"name": "plug/forms",
+	"description": "Lightweight, secure forms for Kirby 6: validation, CSRF, honeypot, rate limiting, reCAPTCHA v3, email and JSON logging, with or without JavaScript",
+	"type": "kirby-plugin",
+	"version": "0.1.0",
+	"license": "MIT",
+	"authors": [
+		{
+			"name": "Plug Branding Agency",
+			"homepage": "https://plug.be"
+		}
+	],
+	"require": {
+		"php": "^8.3",
+		"getkirby/composer-installer": "^1.2"
+	},
+	"autoload": {
+		"psr-4": {
+			"Plug\\Forms\\": "src/"
+		}
+	},
+	"extra": {
+		"installer-name": "plug-forms"
+	},
+	"config": {
+		"allow-plugins": {
+			"getkirby/composer-installer": true
+		}
+	}
+}

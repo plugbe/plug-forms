@@ -1,0 +1,26 @@
+<?php
+
+return [
+	'plug-forms.success'               => 'Thank you! Your message has been sent.',
+	'plug-forms.error.invalid'         => 'Please check the highlighted fields.',
+	'plug-forms.error.required'        => 'This field is required.',
+	'plug-forms.error.email'           => 'Please enter a valid email address.',
+	'plug-forms.error.url'             => 'Please enter a valid URL.',
+	'plug-forms.error.maxLength'       => 'Please use no more than {value} characters.',
+	'plug-forms.error.minLength'       => 'Please use at least {value} characters.',
+	'plug-forms.error.accepted'        => 'Please tick this box to continue.',
+	'plug-forms.error.expired'         => 'The form has expired. Please refresh the page and try again.',
+	'plug-forms.error.tooFast'         => 'The form was sent too quickly. Please try again.',
+	'plug-forms.error.blocked'         => 'The form could not be sent.',
+	'plug-forms.error.recaptcha'       => 'We could not confirm that you are not a robot. Please try again.',
+	'plug-forms.error.javascript'      => 'Please enable JavaScript to send this form.',
+	'plug-forms.error.rateLimit'       => 'You have sent too many messages. Please try again later.',
+	'plug-forms.error.failed'          => 'Something went wrong while sending. Please try again later.',
+	'plug-forms.error.network'         => 'No connection. Please check your internet and try again.',
+	'plug-forms.error.file.count'      => 'You can add at most {max} file(s).',
+	'plug-forms.error.file.size'       => 'The file is too large (maximum {max}).',
+	'plug-forms.error.file.type'       => 'This file type is not allowed ({types}).',
+	'plug-forms.error.file.upload'     => 'The file could not be uploaded.',
+	'plug-forms.email.subject'         => 'New message via {site} ({form})',
+	'plug-forms.email.intro'           => 'New message via the form of',
+];
